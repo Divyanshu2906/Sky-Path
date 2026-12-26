@@ -27,6 +27,16 @@ In addition to the tutorial content, I independently designed and implemented a 
 * Basic game architecture and scripting
 * Designing and implementing custom gameplay systems
 
+## Controls
+
+| Action | Key / Input |
+| :--- | :--- |
+| **Move Up** | `Spacebar` |
+| **Move Down** | `S` |
+| **Move Left** | `A` |
+| **Move Right** | `D` |
+| **Pause Game** | `P` |
+
 ## Note
 
 This project was completed as a learning exercise and is not an original game concept. However, I extended the project by creating my own fuel management system and UI implementation. It represents my first completed Unity project and the beginning of my game development journey.
